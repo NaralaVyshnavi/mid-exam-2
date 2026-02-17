@@ -52,13 +52,13 @@
                removeButton.innerText="remove";
                removeButton.addEventListener("click",function(){
                 todos.splice(id,1);
-                window.localStorage.setItem("todos",todos);
+                window.localStorage.setItem("todos",JSON.stringify(todos));
 
                 genTodoList();
                 
                })   
-               document.getElementById("todolist").appendChild(li);
-               document.getElementById("todolist").appendChild(removeButton);
+               document.getElementById("todolist").append(li);
+               document.getElementById("todolist").append(removeButton);
             });
         }
     </script>
